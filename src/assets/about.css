@@ -1,4 +1,4 @@
-/* (R)Evolution about page. Builds on articles.css: the contents header, the toner edge, the pixel rules. */
+/* Mansus about page. Builds on articles.css: the contents header, the toner edge, the pixel rules. */
 
 .about {
   --col: clamp(140px, 22vw, 340px);

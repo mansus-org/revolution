@@ -2,7 +2,7 @@
   "name": "revolution",
   "version": "1.0.0",
   "private": true,
-  "description": "(R)Evolution, the public notebook of the Mansus group. Built with Eleventy from markdown.",
+  "description": "Mansus, the public notebook of the Mansus group. Built with Eleventy from markdown.",
   "type": "module",
   "scripts": {
     "start": "eleventy --serve",

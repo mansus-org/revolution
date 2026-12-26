@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if pageType == "article" %}{{ title }} · {% elif pageType == "contents" %}Contents · {% elif pageType == "about" %}About · {% endif %}{{ site.title }} · {{ site.group }}</title>
+<title>{% if pageType == "article" %}{{ title }} · {% elif pageType == "contents" %}Contents · {% elif pageType == "about" %}About · {% endif %}{{ site.title }}{% if site.group != site.title %} · {{ site.group }}{% endif %}</title>
 <meta name="description" content="{{ dek or description or site.description }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,10 +22,10 @@
 {%- if pageType == "landing" %}
   <a class="mark" href="#top" aria-label="Mansus, back to top">mansus</a>
 {%- else %}
-  <a class="mark" href="/" aria-label="Mansus, (R)Evolution front page">mansus</a>
+  <a class="mark" href="/" aria-label="Mansus, front page">mansus</a>
   <nav aria-label="Breadcrumb / Ruta">
     <ol class="crumbs">
-      <li><a href="/">(Я)Evolution</a></li>
+      <li><a href="/">Mansus</a></li>
       <li><a href="/articles/"{% if pageType == "contents" %} aria-current="page"{% endif %}><span lang="en">Contents</span><span lang="es">Índice</span></a></li>
       {%- if pageType == "about" %}
       <li><a href="/about/" aria-current="page"><span lang="en">About</span><span lang="es">Sobre</span></a></li>

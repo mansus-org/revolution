@@ -1,4 +1,5 @@
-// 1-bit drawing shared by every page: the R, the Я, the five category signs,
+// 1-bit drawing shared by every page: the M, the R and the Я it used to be,
+// the five category signs,
 // and the dither that stands in for grey. Exposed as window.Bitmap.
 window.Bitmap = (() => {
   const NS = "http://www.w3.org/2000/svg";
@@ -17,6 +18,22 @@ window.Bitmap = (() => {
     "##..##..",
     "##...##.",
     "##...##.",
+    "##....##",
+    "##....##",
+  ];
+  // Mansus. The same strokes as the R: two-cell stems, its diagonals meeting.
+  const M = [
+    "##....##",
+    "###..###",
+    "########",
+    "##.##.##",
+    "##....##",
+    "##....##",
+    "##....##",
+    "##....##",
+    "##....##",
+    "##....##",
+    "##....##",
     "##....##",
     "##....##",
   ];
@@ -179,15 +196,16 @@ window.Bitmap = (() => {
 
   const blank = (rows) => rows.map((r) => ".".repeat(r.length));
 
-  // Title bitmaps: (Я) over a ghost of (R), and the reverse.
+  // Title bitmaps: (M), with the name it used to have showing through as an
+  // e-ink ghost: (Я) at the top of the page, (R) at the bottom.
+  const bracket = (rows) => compose([{ rows: OPEN, gap: 1 }, { rows, gap: 1 }, { rows: CLOSE }]);
   const TITLES = {
-    front: [compose([{ rows: OPEN, gap: 1 }, { rows: YA, gap: 1 }, { rows: CLOSE }]),
-            compose([{ rows: OPEN, gap: 1 }, { rows: R, gap: 1 }, { rows: CLOSE }])],
+    front: [bracket(M), bracket(YA)],
+    back: [bracket(M), bracket(R)],
   };
-  TITLES.back = [TITLES.front[1], TITLES.front[0]];
 
   // Any page can ask for a bitmap with markup alone:
-  //   data-bitmap="front|back"  the title, (Я) or (R) with its ghost
+  //   data-bitmap="front|back"  the title, (M) over a ghost of (Я) or (R)
   //   data-sweep                paint it in row by row
   //   data-glyph="ideas"        a category sign, crisp
   //   data-misprint             the sign doubled by a dithered, offset copy

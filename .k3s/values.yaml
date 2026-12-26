@@ -1,8 +1,9 @@
-# Deploy settings for revolution.mansus.org on the mansus.org cluster.
+# Deploy settings for mansus.org on the mansus.org cluster.
 # All options: charts/app/values.yaml in nemoNoboru/k3s-hetzner-gitops.
 
 ingress:
-  host: revolution.mansus.org
+  host: mansus.org
+  extraHosts: [www.mansus.org, revolution.mansus.org]   # the old address keeps working: agents fetch /bootstrap/ from it
 
 port: 8080
 
