@@ -1,4 +1,4 @@
-/* (R)Evolution contents and article pages. Tokens and chrome: base.css.
+/* Mansus contents and article pages. Tokens and chrome: base.css.
    Zine paste-up in two inks: strips stuck down by hand, toner that frays into dither,
    leaders and ghosts made of pixels, never of grey. */
 
@@ -412,7 +412,7 @@ html[data-lang="en"] .untranslated-note { display: none; }
   padding: clamp(40px, 6vw, 88px) var(--pad) 0;
 }
 
-/* Running head, on its side, the way EVOLUTION stands on the landing. */
+/* Running head, on its side, the way MANSUS stands on the landing. */
 .runner {
   align-self: start;
   position: sticky;

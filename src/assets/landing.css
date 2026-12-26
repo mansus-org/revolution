@@ -1,4 +1,4 @@
-/* (R)Evolution landing. Tokens, type and chrome live in base.css. */
+/* Mansus landing. Tokens, type and chrome live in base.css. */
 
 :root {
   --bitmap-w: min(58vw, calc(82svh * 1.2));
@@ -35,7 +35,7 @@
   letter-spacing: var(--title-tracking);
 }
 
-/* "EVOLUTION" stands on its end, reading up the edge of the page. */
+/* "MANSUS" stands on its end, reading up the edge of the page. */
 .spine {
   grid-area: spine;
   writing-mode: vertical-rl;

@@ -33,7 +33,7 @@ needs_es:
 A new runner can set itself up. Put `itsaplan-runner.json` in an empty folder and send its agent one line:
 
 ```
-Read https://revolution.mansus.org/bootstrap/setup.md and follow it.
+Read https://mansus.org/bootstrap/setup.md and follow it.
 ```
 
 It installs [standing instructions](/bootstrap/coordinator.md) and [skills](/bootstrap/paseo-orchestrate/SKILL.md), and tests Paseo. You still supply the API key, the `gh` sign-in and the MCP switch. Read [setup.md](/bootstrap/setup.md) first: you are handing your agent instructions from a web page.
